@@ -1,0 +1,8 @@
+{
+  "name": "Todo List",
+  "description": "An interactive, client-side To-Do List application with local persistence, CRUD operations, and advanced filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
